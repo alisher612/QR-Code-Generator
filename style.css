@@ -1,0 +1,138 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container Styling */
+.container {
+    width: 420px;
+    padding: 30px 40px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.01);
+}
+
+.container p {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #2e2e2e;
+}
+
+/* Input Styling */
+.container input {
+    width: 100%;
+    height: 48px;
+    border: 2px solid #6c63ff;
+    outline: none;
+    padding: 12px 14px;
+    margin: 12px 0 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.container input:focus {
+    border-color: #4e46e5;
+    box-shadow: 0 0 8px rgba(78, 70, 229, 0.2);
+}
+
+/* Button Styling */
+.container button {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(135deg, #6c63ff, #4e46e5);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 10px 20px rgba(108, 99, 255, 0.3);
+}
+
+.container button:hover {
+    background: linear-gradient(135deg, #4e46e5, #372ebf);
+    transform: translateY(-2px);
+}
+
+/* Image Box Styling */
+#imgBox {
+    width: 220px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: 
+        max-height 0.5s ease,
+        opacity 0.5s ease,
+        transform 0.4s ease;
+    margin: auto;
+}
+
+#imgBox img {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#imgBox.show-img {
+    max-height: 320px;
+    margin: 20px auto 0;
+    opacity: 1;
+    border: 2px solid #e0e0e0;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    transform: scale(1);
+    transition: 
+        max-height 0.5s ease,
+        opacity 0.5s ease,
+        transform 0.4s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Error Animation */
+.error {
+    animation: shake 0.25s linear 4;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-4px);
+    }
+    50% {
+        transform: translateX(4px);
+    }
+    75% {
+        transform: translateX(-4px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+
